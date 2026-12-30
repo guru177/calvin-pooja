@@ -1059,7 +1059,7 @@
 
   // In units of the 576 x 1024 frame.
   const TUCKED = 694;   // how far below its final place the letter starts
-  const CARD_HEIGHT = 800;
+  const CARD_HEIGHT = 1024;
 
   function startLetter() {
     const section = $('letter');

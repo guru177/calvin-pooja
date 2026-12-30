@@ -234,26 +234,16 @@ button {
   height: calc(1580% / 10.24);
 }
 
-/* The final pose, exactly as in the reference picture; clipped to the paper. */
+/* The letter picture already holds its place in the 576 x 1024 frame. */
 .letter__card {
-  top: calc(92% / 10.24);
-  left: calc(30% / 5.76);
-  width: calc(522% / 5.76);
-  height: calc(800% / 10.24);
-  clip-path: polygon(1.15% 0.9%, 98% 1.05%, 99.2% 100%, 0.75% 100%);
+  inset: 0;
+  width: 100%;
+  height: 100%;
   will-change: transform;
 }
 
-.letter__ink {
-  font-family: "Crimson Text", "Minion Pro", Georgia, serif;
-  font-weight: 600;
-  fill: #4a0a10;
-  stroke: #4a0a10;
-  stroke-width: 0.28;
-}
-
-.letter__bold {
-  stroke-width: 0.7;
+.letter__card img {
+  object-fit: fill;
 }
 
 /* ---------- Calendar ---------- */
@@ -508,7 +498,7 @@ button {
   height: 28.2cqw;
   max-height: 28.2cqw;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center center;
   justify-self: center;
   align-self: center;
   border-radius: 1.3cqw;
@@ -747,9 +737,10 @@ button {
   transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
-.verses.is-inview .verses__block--gita { transition-delay: 0.05s; }
-.verses.is-inview .verses__divider--one { transition-delay: 0.28s; }
-.verses.is-inview .verses__block--bible { transition-delay: 0.44s; }
+.verses.is-inview .verses__divider--top { transition-delay: 0.05s; }
+.verses.is-inview .verses__block--gita { transition-delay: 0.16s; }
+.verses.is-inview .verses__divider--one { transition-delay: 0.34s; }
+.verses.is-inview .verses__block--bible { transition-delay: 0.48s; }
 .verses.is-inview .verses__divider--two { transition-delay: 0.66s; }
 .verses.is-inview .verses__block--close { transition-delay: 0.8s; }
 
@@ -769,79 +760,58 @@ button {
 .verses__block,
 .verses__divider {
   position: absolute;
-  left: 12%;
-  right: 12%;
+  left: 11%;
+  right: 11%;
   width: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-.verses__block--gita { top: 10.2%; }
-
-.verses__divider--one { top: 35.6%; }
-
-.verses__block--bible { top: 41.1%; }
-
-.verses__divider--two { top: 61.6%; }
-
-.verses__block--close {
-  top: 68.3%;
-  left: 10%;
-  right: 10%;
+.verses__divider--top {
+  top: 22.2%;
+  left: 16%;
+  right: 16%;
 }
 
-.verses__mark,
+.verses__block--gita { top: 27%; }
+
+.verses__divider--one { top: 42%; }
+
+.verses__block--bible { top: 47%; }
+
+.verses__divider--two { top: 60%; }
+
+.verses__block--close {
+  top: 64.8%;
+  left: 8%;
+  right: 8%;
+}
+
 .verses__divider {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  gap: 1.6cqw;
-  width: 100%;
+  gap: 1.4cqw;
   color: #c49a45;
-}
-
-.verses__mark--om {
-  width: 34%;
-}
-
-.verses__divider {
-  width: auto;
 }
 
 .verses__rule {
   flex: 1;
   height: 1px;
-  background: linear-gradient(90deg, transparent, #c49a45 18%, #c49a45 82%, transparent);
-}
-
-.verses__om {
-  display: grid;
-  place-items: center;
-  width: 9.6cqw;
-  height: 9.6cqw;
-  font-family: "Nirmala UI", "Mangal", sans-serif;
-  font-size: 8.6cqw;
-  line-height: 1;
-  color: #c49a45;
-  transform: translateY(0.04em);
-}
-
-.verses__cross {
-  width: 4.6cqw;
-  height: 7.2cqw;
+  background: linear-gradient(90deg, transparent, #c49a45 16%, #c49a45 84%, transparent);
 }
 
 .verses__lotus {
-  width: 12cqw;
-  height: 7.4cqw;
+  width: 15.2cqw;
+  height: 6.2cqw;
   flex: none;
 }
 
 .verses__hearts {
-  width: 8.4cqw;
-  height: 5.1cqw;
+  width: 5.6cqw;
+  height: 4.8cqw;
   flex: none;
 }
 
@@ -851,73 +821,34 @@ button {
   color: #c49a45;
 }
 
-.verses__title {
-  margin: 1.15cqw 0 0;
-  font-family: "Cinzel", "Times New Roman", serif;
-  font-weight: 600;
-  font-size: 4.2cqw;
-  letter-spacing: 0.08em;
-  line-height: 1.15;
-  text-transform: uppercase;
-}
-
-.verses__block--gita .verses__cite {
-  margin-top: 0.7cqw;
-}
-
-.verses__block--gita .verses__quote {
-  margin-top: 0.85cqw;
-}
-
-.verses__block--gita .verses__quote p {
-  line-height: 1.18;
-}
-
-.verses__block--gita .verses__meaning {
-  margin-top: 0.7cqw;
-}
-
-.verses__cite {
-  margin: 1.05cqw 0 0;
-  color: #a97832;
-  font-family: "Crimson Text", Georgia, serif;
-  font-style: italic;
-  font-weight: 600;
-  font-size: 3.45cqw;
-  line-height: 1.2;
-}
-
 .verses__quote {
-  margin: 1.35cqw 0 0;
-}
-
-.verses__block--bible .verses__cite {
-  margin-top: 1.7cqw;
-}
-
-.verses__block--bible .verses__quote {
-  margin-top: 2.3cqw;
-}
-
-.verses__block--bible .verses__meaning {
-  margin-top: 1.55cqw;
+  margin: 0;
 }
 
 .verses__quote p {
   margin: 0;
   font-family: "Crimson Text", Georgia, serif;
+  font-style: italic;
   font-weight: 600;
-  font-size: 4.15cqw;
-  line-height: 1.28;
+  font-size: 4.85cqw;
+  line-height: 1.18;
+}
+
+.verses__quote--script p {
+  font-family: "Great Vibes", "Snell Roundhand", cursive;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 8.6cqw;
+  line-height: 1;
 }
 
 .verses__meaning {
-  margin: 1.2cqw 0 0;
+  margin: 1.35cqw 0 0;
   color: #8d6230;
   font-family: "Crimson Text", Georgia, serif;
   font-style: italic;
   font-weight: 600;
-  font-size: 3.15cqw;
+  font-size: 3.35cqw;
   line-height: 1.25;
 }
 
@@ -925,23 +856,11 @@ button {
   font-style: italic;
 }
 
-.verses__mark + .verses__title {
-  margin-top: 0.55cqw;
-}
-
-.verses__block--gita .verses__mark + .verses__title {
-  margin-top: 7.2cqw;
-}
-
-.verses__block--bible .verses__mark + .verses__title {
-  margin-top: 1.5cqw;
-}
-
 .verses__vow {
   margin: 0;
   max-width: 100%;
   font-family: "Great Vibes", "Snell Roundhand", cursive;
-  font-size: 8.5cqw;
+  font-size: 8.4cqw;
   line-height: 1.02;
 }
 
@@ -949,8 +868,8 @@ button {
   position: static;
   left: auto;
   right: auto;
-  width: 74%;
-  margin-top: 1.15cqw;
+  width: 72%;
+  margin-top: 1.3cqw;
 }
 
 /* ---------- RSVP ---------- */
