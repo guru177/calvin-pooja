@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#160202">
+  <title>Calvin Jude &amp; Pooja Dileep | 28 February 2027</title>
+  <link rel="preload" href="assets/fonts/great-vibes.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+  <main class="stage">
+    <section class="hero" aria-label="Wedding invitation">
+      <video id="film" class="hero__film" src="assets/wedding-dance.mp4" playsinline muted preload="auto" disablepictureinpicture></video>
+      <canvas id="hold" class="hero__film hero__hold" aria-hidden="true"></canvas>
+      <canvas id="glitterfall" class="hero__glitterfall" aria-hidden="true"></canvas>
+
+      <!-- Drawn in the 576 x 1024 frame of the reference artwork and scaled like the
+           film behind it, so the lettering keeps its place on every phone.
+           The second viewBox number lifts the whole title: larger is higher. -->
+      <h1 class="hero__title" aria-label="Calvin Jude and Pooja Dileep, 28 February 2027">
+        <svg viewBox="0 95 576 1024" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffe0a0"/>
+              <stop offset="0.5" stop-color="#f0c06c"/>
+              <stop offset="1" stop-color="#d98f3a"/>
+            </linearGradient>
+            <linearGradient id="rule">
+              <stop offset="0" stop-color="#e0a04a" stop-opacity="0"/>
+              <stop offset="0.35" stop-color="#e0a04a"/>
+              <stop offset="1" stop-color="#f6cd80"/>
+            </linearGradient>
+            <radialGradient id="shade">
+              <stop offset="0" stop-color="#1a0502" stop-opacity="0.78"/>
+              <stop offset="0.55" stop-color="#1a0502" stop-opacity="0.5"/>
+              <stop offset="1" stop-color="#1a0502" stop-opacity="0"/>
+            </radialGradient>
+
+            <g id="scroll">
+              <path d="M1.2-1.6C3.6-4.4 3.6-8.6 5.4-11.6 6.7-13.8 9.6-13.6 10-11.2 10.4-8 6.4-3.4 1.6-.9Z"/>
+              <path d="M2-.6C5.4-2.4 7-5.6 9.8-7 12.4-8.2 14.4-6.2 13.2-4.2 11.4-1.4 6.4.2 2 .4Z"/>
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M4 1.6C8.6 3.4 11.4 1.2 14.2-2.2 16.6-5.2 20.4-7.4 23-5.2 25.2-3.2 23.6-.2 21.2-.5 19.6-.7 19.4-2.4 20.6-3"/>
+                <path d="M13.4 1.6C15.6 3.8 19.4 3.8 22.6 1.4 25.6-.9 28.6-3.2 31.2-1.8 33.6-.4 32.8 2.8 30.4 2.9 28.8 2.9 28.2 1.4 29.2.6"/>
+                <path stroke-width="1.3" d="M9.4 2.4C10 4.6 12.8 4.8 13.2 2.8"/>
+              </g>
+            </g>
+            <g id="crest">
+              <path d="M0-23.2C1.4-19.6 4.3-16.6 4.3-12.4 4.3-8 1.6-4.6 0-1.6-1.6-4.6-4.3-8-4.3-12.4-4.3-16.6-1.4-19.6 0-23.2Z"/>
+              <use href="#scroll"/>
+              <use href="#scroll" transform="scale(-1 1)"/>
+              <path d="M0 .4 2.8 3.6 0 8.2-2.8 3.6Z"/>
+            </g>
+            <g id="dart">
+              <rect y="-0.6" width="110" height="1.2" fill="url(#rule)"/>
+              <path d="M108-.6 110-1.8 121 0 110 1.8 108 .6Z"/>
+            </g>
+
+            <g id="ink">
+              <use href="#crest" transform="translate(289 198.7)"/>
+              <use href="#crest" transform="translate(289 409.6) scale(0.97 -0.97)"/>
+              <use href="#crest" transform="translate(289 477.7) scale(0.84 -0.84)"/>
+
+              <text font-size="77.9" transform="translate(130.7 277.5) scale(0.898 1)">C</text>
+              <text font-size="47.9" transform="translate(183.3 266) scale(0.875 1)" x="0 34.8 59.1 94.7 113">ALVIN</text>
+              <text font-size="59.1" transform="translate(330.9 264.3) scale(1.139 1)">J</text>
+              <text font-size="47.9" transform="translate(356.7 266) scale(0.841 1)" x="0 38.7 77.7">UDE</text>
+
+              <text class="hero__amp" font-size="53.2" transform="translate(266.3 325.9) scale(0.95 1)">&amp;</text>
+
+              <text font-size="67.4" transform="translate(112.6 382.4) scale(0.921 1)">P</text>
+              <text font-size="48.2" transform="translate(148.8 378.5) scale(0.975 1)" x="0 42.6 84.3 101.8">OOJA</text>
+              <text font-size="67.4" transform="translate(301 382.4) scale(0.863 1)">D</text>
+              <text font-size="48.2" transform="translate(349.3 378.5) scale(0.901 1)" x="0 18.4 47.3 77.2 107">ILEEP</text>
+
+              <text font-size="22.5" transform="translate(163.3 460.5) scale(1.131 1)" x="0 15.2">28</text>
+              <text font-size="24.3" transform="translate(206.5 460.5)">F</text>
+              <text font-size="21.3" transform="translate(221.9 460.5) scale(1.071 1)" x="0 15 30.3 46.7 65.3 83 99">EBRUARY</text>
+              <text font-size="22.5" transform="translate(358.4 460.5) scale(1.077 1)" x="0 15.4 31 46.3">2027</text>
+            </g>
+          </defs>
+
+          <ellipse cx="289" cy="338" rx="275" ry="225" fill="url(#shade)"/>
+
+          <g fill="url(#gold)" color="#ecb964">
+            <rect x="174" y="198.1" width="84" height="1.2" fill="url(#rule)"/>
+            <rect x="-403" y="198.1" width="83" height="1.2" fill="url(#rule)" transform="scale(-1 1)"/>
+            <use href="#dart" transform="translate(140 305.3)"/>
+            <use href="#dart" transform="translate(438 305.3) scale(-1 1)"/>
+            <rect x="148.5" y="409" width="109.5" height="1.2" fill="url(#rule)"/>
+            <rect x="-428" y="409" width="108" height="1.2" fill="url(#rule)" transform="scale(-1 1)"/>
+            <rect x="172.8" y="477.1" width="89.2" height="1.2" fill="url(#rule)"/>
+            <rect x="-406" y="477.1" width="90" height="1.2" fill="url(#rule)" transform="scale(-1 1)"/>
+          </g>
+
+          <!-- Struck twice: a bronze edge below and to the right, then the gold face. -->
+          <use href="#ink" x="0.7" y="0.8" fill="#8f4d16" color="#8f4d16"/>
+          <use href="#ink" fill="url(#gold)" color="#ecb964"/>
+        </svg>
+      </h1>
+
+      <button id="sound" class="sound" type="button" aria-label="Mute music" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>
+          <path class="sound__on" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.8a7.4 7.4 0 0 1 0 10.4"/>
+          <path class="sound__off" d="m16 9.5 5 5m0-5-5 5"/>
+        </svg>
+      </button>
+    </section>
+
+    <!-- The letter rises between the open flap behind and the pocket in front.
+         Everything is drawn in the 576 x 1024 frame of the reference picture. -->
+    <section id="letter" class="letter" aria-label="The invitation letter">
+      <div class="letter__view">
+        <div class="letter__scene">
+          <img class="letter__curtain" src="assets/envelope-scene.webp" alt="" decoding="async">
+          <canvas id="letterfall" class="letter__layer" aria-hidden="true"></canvas>
+
+          <svg class="letter__layer" viewBox="0 0 576 1024" aria-hidden="true">
+            <defs>
+              <clipPath id="flap-shape"><path d="M33 719C60 706 82 688 108 664L262 510Q290 484 318 510L472 664C498 688 521 706 549 719V900H33Z"/></clipPath>
+              <linearGradient id="flap-rim" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stop-color="#d9963f"/><stop offset="0.45" stop-color="#b9702a"/><stop offset="1" stop-color="#ffd68a"/>
+              </linearGradient>
+            </defs>
+            <image href="assets/flap.jpg" x="30" y="480" width="522" height="420" clip-path="url(#flap-shape)"/>
+            <path d="M33 722.5H549" stroke="#7a3a17" stroke-width="1" opacity="0.7"/>
+            <path d="M33 719C60 706 82 688 108 664L262 510Q290 484 318 510L472 664C498 688 521 706 549 719" fill="none" stroke="url(#flap-rim)" stroke-width="2.4"/>
+          </svg>
+
+          <div id="card" class="letter__card">
+            <img src="assets/letter.jpg" alt="" decoding="async">
+            <!-- Change the wording here. textLength holds each line to its width in
+                 the picture: remove it from a line you reword. -->
+            <svg viewBox="30 92 522 800">
+              <image href="assets/letter-names.svg" x="30" y="92" width="522" height="800" role="img" aria-label="Calvin Jude and Pooja Dileep. Christian + Hindu Fusion"/>
+              <g class="letter__ink">
+                <text x="151.9" y="200.5" font-size="16.1" textLength="268.6" lengthAdjust="spacingAndGlyphs">Together with the blessings of our families</text>
+                <text x="103.3" y="223.2" font-size="14.6" textLength="368.3" lengthAdjust="spacingAndGlyphs">With hearts filled with love and gratitude, we joyfully invite you</text>
+                <text x="186.9" y="240.8" font-size="14.9" textLength="201" lengthAdjust="spacingAndGlyphs">to celebrate the beautiful union of</text>
+
+                <text x="186.2" y="465.4" font-size="23.9" textLength="245.8" lengthAdjust="spacingAndGlyphs">Sunday, 28 February 2027</text>
+
+                <text x="131.4" y="505.8" font-size="14.8" textLength="151" lengthAdjust="spacingAndGlyphs">MARRIAGE CEREMONY</text>
+                <text x="132.3" y="525.6" font-size="14.2" textLength="154.3" lengthAdjust="spacingAndGlyphs">Venue: SB Hall, Kodungallur</text>
+                <text x="138" y="543.1" font-size="14.4" textLength="130" lengthAdjust="spacingAndGlyphs">Time: To be announced</text>
+                <g font-style="italic">
+                  <text x="138.8" y="562.4" font-size="12.8" textLength="132.4" lengthAdjust="spacingAndGlyphs">*Detailed venue information</text>
+                  <text x="160.4" y="575" font-size="12.4" textLength="84.8" lengthAdjust="spacingAndGlyphs">will be shared later.</text>
+                </g>
+
+                <text x="352.9" y="506.7" font-size="14.3" textLength="136.2" lengthAdjust="spacingAndGlyphs">WEDDING RECEPTION</text>
+                <text x="358.6" y="526.9" font-size="15.3" textLength="88.2" lengthAdjust="spacingAndGlyphs">Time: 6:00 PM</text>
+                <text x="354" y="547.1" font-size="15.1" textLength="118.6" lengthAdjust="spacingAndGlyphs">Venue: Durbar Hall,</text>
+                <text x="373.4" y="566" font-size="14.6" textLength="73" lengthAdjust="spacingAndGlyphs">Kodungallur</text>
+
+                <text x="172.8" y="621.9" font-size="17.2" textLength="231.3" lengthAdjust="spacingAndGlyphs">With the blessings of our parents</text>
+                <text class="letter__bold" x="289.4" y="650.2" font-size="19.2" text-anchor="middle">Dileep &amp; Smitha</text>
+                <text class="letter__bold" x="289.4" y="674.5" font-size="19.2" text-anchor="middle">Steephan Antony &amp; Leela Steephan</text>
+
+                <text x="116.6" y="767.4" font-size="14.6" textLength="152" lengthAdjust="spacingAndGlyphs">&#8220;Two are better than one.&#8221;</text>
+                <text x="129.6" y="786.3" font-size="12.7" textLength="122.4" lengthAdjust="spacingAndGlyphs">&#8212; Ecclesiastes 4:9, Bible</text>
+                <text x="312.3" y="768.8" font-size="14.4" textLength="151" lengthAdjust="spacingAndGlyphs">&#8220;Let your heart be devoted</text>
+                <text x="348.8" y="785.4" font-size="14.3" textLength="77.4" lengthAdjust="spacingAndGlyphs">to your duty.&#8221;</text>
+                <text x="330" y="801.1" font-size="12.7" textLength="111.2" lengthAdjust="spacingAndGlyphs">&#8212; Bhagavad Gita 2:47</text>
+              </g>
+            </svg>
+          </div>
+
+          <svg class="letter__layer" viewBox="0 0 576 1024" aria-hidden="true">
+            <defs>
+              <!-- The pocket's gold rim, stepping up over the wax seal in the middle. -->
+              <clipPath id="pocket-shape"><path d="M5 1024 6 1000 8 950 9.8 900 11.6 850 12.6 800 13.6 770 15.3 745 16.2 735 18 729.5 22 724.5 28 721 33.2 719V748.6L50 761 70 777 90 792 110 807 130 821 150 834 170 847 190 859 205 868 220 877 227 880.8 236 876.5 241 874.5 246 870.6 252 864 261 856.6 270.6 852 278 850 286 848.9 294 848.9 302 849.6 314 854 325 860.2 333 866.6 338 873.3 341.5 876.5 347 879.5 354.5 879.8 365 874 380 866 395 857 410 848 430 836 450 822 470 808 490 794 510 778 530 763 548.8 748.6V721L553 723 559 728 562 734 563 745 562 770 562.8 800 564.6 850 566 900 567 950 569 1000 570 1024Z"/></clipPath>
+            </defs>
+            <image href="assets/pocket.jpg" y="712" width="576" height="312" clip-path="url(#pocket-shape)"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- The desk calendar. calendar.js prints both months in the same style: February on the page
+         of the picture, January on a sheet that turns over the coils, behind the flowers. -->
+    <section id="calendar" class="calendar" aria-label="Save the date. February 2027: Calvin Jude and Pooja Dileep, Sunday, 28 February 2027">
+      <div class="calendar__view">
+        <div id="calendar-scene" class="calendar__scene">
+          <img class="calendar__picture" src="assets/calendar-velvet.jpg" alt="" decoding="async">
+          <canvas id="calendar-february" class="calendar__page" aria-hidden="true"></canvas>
+          <img class="calendar__heart" src="assets/calendar-heart.png" alt="" decoding="async">
+        </div>
+        <img class="calendar__title" src="assets/save-the-date.svg" alt="Save the Date" decoding="async">
+        <canvas id="calendar-3d" class="calendar__layer" aria-hidden="true"></canvas>
+        <div class="calendar__scene">
+          <img class="calendar__flowers" src="assets/calendar-front-top.png" alt="" decoding="async">
+          <img class="calendar__flowers calendar__flowers--side" src="assets/calendar-front-side.png" alt="" decoding="async">
+        </div>
+        <canvas id="confetti" class="calendar__layer" aria-hidden="true"></canvas>
+        <button id="calendar-tap" class="calendar__tap" type="button" aria-label="Turn the calendar to 28 February 2027"></button>
+      </div>
+    </section>
+
+    <!-- Event details, from the reference picture: silk, flowers, rings and cards. -->
+    <section id="events" class="events" aria-label="Event details. Marriage ceremony on 28 February 2027 at SB Hall, Kodungallur. Reception at 6:00 PM on 28 February 2027 at Durbar Hall, Kodungallur.">
+      <div class="events__frame">
+        <img class="events__picture" src="assets/events-scene.jpg" alt="" width="576" height="1024" decoding="async">
+        <span class="events__sheen" aria-hidden="true"></span>
+        <a class="events__place events__place--ceremony" href="https://www.google.com/maps/search/?api=1&amp;query=SB+Convention+Centre+RBM+Arcade+Kodungallur" target="_blank" rel="noopener noreferrer" aria-label="SB Hall location">SB Hall location</a>
+        <a class="events__place events__place--reception" href="https://www.google.com/maps/search/?api=1&amp;query=Kbees+Durbar+Convention+Centre+Kodungallur" target="_blank" rel="noopener noreferrer" aria-label="Durbar Hall location">Durbar Hall location</a>
+      </div>
+    </section>
+
+    <!-- Family blessings, from the reference picture: velvet, parents and the family scene. -->
+    <section id="family" class="family" aria-label="Family blessings. Two families, two traditions, one beautiful beginning. With the blessings of our parents, Dileep and Smitha, and Steephan Antony and Leela Steephan. Your presence and blessings will make our special day even more memorable.">
+      <div class="family__frame">
+        <img class="family__picture" src="assets/family-scene.jpg" alt="" width="576" height="1024" decoding="async">
+        <span class="family__sheen" aria-hidden="true"></span>
+        <canvas class="family__sprinkles" aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <!-- Scripture verses, set on the silk background the same way as the reference picture. -->
+    <section id="verses" class="verses" aria-label="Bhagavad Gita, Chapter 2, Verse 20. The soul is eternal. It is never born, nor does it ever die. Meaning: True essence is beyond time and death. Holy Bible, 1 Corinthians 13:8. Love never fails. Meaning: True love endures and never fades away. A love beyond time, a bond beyond forever.">
+      <div class="verses__frame">
+        <img class="verses__bg" src="assets/verses-bg.jpg" alt="" width="576" height="1024" decoding="async">
+        <div class="verses__copy">
+          <div class="verses__block verses__block--gita">
+          <div class="verses__mark verses__mark--om" aria-hidden="true">
+            <span class="verses__rule"></span>
+            <span class="verses__om">ॐ</span>
+            <span class="verses__rule"></span>
+          </div>
+
+          <h2 class="verses__title">Bhagavad Gita</h2>
+          <p class="verses__cite">Chapter 2, Verse 20</p>
+          <blockquote class="verses__quote">
+            <p>“The soul is eternal. It is never born,<br>nor does it ever die.”</p>
+          </blockquote>
+          <p class="verses__meaning"><em>Meaning:</em> True essence is beyond time and death.</p>
+          </div>
+
+          <div class="verses__divider verses__divider--one" aria-hidden="true">
+            <span class="verses__rule"></span>
+            <svg class="verses__lotus" viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 5.5c3.2 6.4 4.6 12.2 4.6 17.2 0 4.6-1.8 7.8-4.6 9.8-2.8-2-4.6-5.2-4.6-9.8 0-5 1.4-10.8 4.6-17.2z"/>
+              <path d="M31.2 32.2c-5.6-.4-11.2-3.2-15.2-8.2 5.4-.6 10.2 1.4 13.4 5.2"/>
+              <path d="M32.8 32.2c5.6-.4 11.2-3.2 15.2-8.2-5.4-.6-10.2 1.4-13.4 5.2"/>
+              <path d="M18.5 33.4c4.6 2.2 9 3.2 13.5 3.2s8.9-1 13.5-3.2"/>
+            </svg>
+            <span class="verses__rule"></span>
+          </div>
+
+          <div class="verses__block verses__block--bible">
+          <div class="verses__mark" aria-hidden="true">
+            <span class="verses__rule"></span>
+            <svg class="verses__cross" viewBox="0 0 28 40">
+              <path fill="currentColor" d="M11.2 1.5h5.6v12.2H27v5.6H16.8V38.5h-5.6V19.3H1v-5.6h10.2z"/>
+            </svg>
+            <span class="verses__rule"></span>
+          </div>
+
+          <h2 class="verses__title">Holy Bible</h2>
+          <p class="verses__cite">1 Corinthians 13:8</p>
+          <blockquote class="verses__quote">
+            <p>“Love never fails.”</p>
+          </blockquote>
+          <p class="verses__meaning"><em>Meaning:</em> True love endures and never fades away.</p>
+          </div>
+
+          <div class="verses__divider verses__divider--two" aria-hidden="true">
+            <span class="verses__rule"></span>
+            <svg class="verses__lotus" viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 5.5c3.2 6.4 4.6 12.2 4.6 17.2 0 4.6-1.8 7.8-4.6 9.8-2.8-2-4.6-5.2-4.6-9.8 0-5 1.4-10.8 4.6-17.2z"/>
+              <path d="M31.2 32.2c-5.6-.4-11.2-3.2-15.2-8.2 5.4-.6 10.2 1.4 13.4 5.2"/>
+              <path d="M32.8 32.2c5.6-.4 11.2-3.2 15.2-8.2-5.4-.6-10.2 1.4-13.4 5.2"/>
+              <path d="M18.5 33.4c4.6 2.2 9 3.2 13.5 3.2s8.9-1 13.5-3.2"/>
+            </svg>
+            <span class="verses__rule"></span>
+          </div>
+
+          <div class="verses__block verses__block--close">
+          <p class="verses__vow">“A love beyond time, a bond<br>beyond forever.”</p>
+
+          <div class="verses__divider verses__divider--heart" aria-hidden="true">
+            <svg class="verses__wave" viewBox="0 0 140 10" preserveAspectRatio="none">
+              <path fill="none" stroke="currentColor" stroke-width="1.4" d="M1 5.2C18 1.6 34 8.4 52 5.2S86 1.4 104 5.4 128 8.2 139 4.6"/>
+            </svg>
+            <svg class="verses__hearts" viewBox="0 0 46 28">
+              <path fill="none" stroke="currentColor" stroke-width="1.7" d="M16.5 24.5C8.8 19.2 5 15.2 5 10.6 5 7.2 7.6 4.8 11 4.8c2.1 0 3.9 1 5 2.6 1.1-1.6 2.9-2.6 5-2.6 3.4 0 6 2.4 6 5.8 0 4.6-3.8 8.6-10.5 13.9z"/>
+              <path fill="none" stroke="currentColor" stroke-width="1.7" d="M29.5 24.5C21.8 19.2 18 15.2 18 10.6c0-3.4 2.6-5.8 6-5.8 2.1 0 3.9 1 5 2.6 1.1-1.6 2.9-2.6 5-2.6 3.4 0 6 2.4 6 5.8 0 4.6-3.8 8.6-10.5 13.9z"/>
+            </svg>
+            <svg class="verses__wave" viewBox="0 0 140 10" preserveAspectRatio="none">
+              <path fill="none" stroke="currentColor" stroke-width="1.4" d="M1 4.6C16 8.2 34 1.6 52 5.2S88 8.4 104 4.8 126 1.8 139 5.4"/>
+            </svg>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP, from the reference card: names, contact, attendance and guests. -->
+    <section id="rsvp" class="rsvp" aria-label="RSVP. Kindly respond by 28 February 2027. Thank you. Your presence is our greatest blessing.">
+      <div class="rsvp__frame">
+        <img class="rsvp__picture" src="assets/rsvp-scene.jpg" alt="" width="576" height="1024" decoding="async">
+        <span class="rsvp__sheen" aria-hidden="true"></span>
+        <form class="rsvp__form" id="rsvp-form" novalidate>
+          <label class="rsvp__sr" for="rsvp-name">Name(s)</label>
+          <input class="rsvp__field rsvp__field--name" id="rsvp-name" name="name" type="text" autocomplete="name" required>
+
+          <label class="rsvp__sr" for="rsvp-phone">Contact Number</label>
+          <input class="rsvp__field rsvp__field--phone" id="rsvp-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+
+          <fieldset class="rsvp__attend">
+            <legend class="rsvp__sr">Will you attend?</legend>
+            <label class="rsvp__choice rsvp__choice--yes">
+              <input type="radio" name="attend" value="Yes" required>
+              <span class="rsvp__sr">Yes</span>
+            </label>
+            <label class="rsvp__choice rsvp__choice--no">
+              <input type="radio" name="attend" value="No">
+              <span class="rsvp__sr">No</span>
+            </label>
+          </fieldset>
+
+          <label class="rsvp__sr" for="rsvp-guests">No. of Guests</label>
+          <input class="rsvp__field rsvp__field--guests" id="rsvp-guests" name="guests" type="number" min="0" max="20" inputmode="numeric">
+
+          <button class="rsvp__send" type="submit">Send</button>
+          <p class="rsvp__note" id="rsvp-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="rsvp-pop" id="rsvp-pop" hidden>
+    <div class="rsvp-pop__card" role="alertdialog" aria-modal="true" aria-labelledby="rsvp-pop-title" aria-describedby="rsvp-pop-text">
+      <p class="rsvp-pop__kicker">RSVP</p>
+      <h2 class="rsvp-pop__title" id="rsvp-pop-title">Sent</h2>
+      <p class="rsvp-pop__text" id="rsvp-pop-text"></p>
+      <button class="rsvp-pop__ok" id="rsvp-pop-ok" type="button">OK</button>
+    </div>
+  </div>
+
+  <button id="preloader" class="preloader" type="button" disabled>
+    <canvas id="glitter" class="preloader__glitter" aria-hidden="true"></canvas>
+    <span id="cue" class="preloader__cue" aria-live="polite">Loading...</span>
+  </button>
+
+  <script src="assets/preloader-art.js"></script>
+  <script src="script.js"></script>
+  <script src="assets/calendar-art.js"></script>
+  <script src="calendar.js"></script>
+</body>
+</html>
