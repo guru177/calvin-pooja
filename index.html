@@ -223,13 +223,89 @@
       </div>
     </section>
 
-    <!-- Event details, from the reference picture: silk, flowers, rings and cards. -->
+    <!-- Event details on the silk background. The title, cards and venues are text and shapes. -->
     <section id="events" class="events" aria-label="Event details. Marriage ceremony on 28 February 2027 at SB Hall, Kodungallur. Reception at 6:00 PM on 28 February 2027 at Durbar Hall, Kodungallur.">
       <div class="events__frame">
-        <img class="events__picture" src="assets/events-scene.jpg" alt="" width="576" height="1024" decoding="async">
+        <img class="events__picture" src="assets/events-bg.jpg" alt="" width="576" height="1024" decoding="async">
+        <div class="events__panel">
+          <h2 class="events__title">Event Details</h2>
+          <div class="events__rule" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 120 22">
+              <path d="M4 11h22" fill="none" stroke="currentColor" stroke-width="1"/>
+              <path d="M28 11c3-6 8-7 12-3 2 2 1 5-2 5-2 0-3-2-2-3" fill="none" stroke="currentColor" stroke-width="1.05" stroke-linecap="round"/>
+              <path d="M60 18.4c-5.2-3.8-7.8-6.4-7.8-9.4 0-2.1 1.6-3.6 3.7-3.6 1.3 0 2.5.7 4.1 2.2 1.6-1.5 2.8-2.2 4.1-2.2 2.1 0 3.7 1.5 3.7 3.6 0 3-2.6 5.6-7.8 9.4z" fill="none" stroke="currentColor" stroke-width="1.15"/>
+              <path d="M92 11c-3-6-8-7-12-3-2 2-1 5 2 5 2 0 3-2 2-3" fill="none" stroke="currentColor" stroke-width="1.05" stroke-linecap="round"/>
+              <path d="M94 11h22" fill="none" stroke="currentColor" stroke-width="1"/>
+            </svg>
+            <span></span>
+          </div>
+
+          <article class="events__card">
+            <svg class="events__rim" viewBox="0 0 540 210" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M28 8h484c10 0 16 8 16 16v8c-8 2-12 8-12 16v114c0 8 4 14 12 16v8c0 8-6 16-16 16H28c-10 0-16-8-16-16v-8c8-2 12-8 12-16V48c0-8-4-14-12-16v-8C12 16 18 8 28 8z" fill="#fff6ea" stroke="#c4923c" stroke-width="3"/>
+              <path d="M34 16h472c6 0 10 5 10 10v6c-6 2-9 7-9 13v120c0 6 3 11 9 13v6c0 5-4 10-10 10H34c-6 0-10-5-10-10v-6c6-2 9-7 9-13V45c0-6-3-11-9-13v-6c0-5 4-10 10-10z" fill="none" stroke="#e4c07a" stroke-width="1.4"/>
+            </svg>
+            <img class="events__art" src="assets/events-church.jpg" alt="" width="189" height="207" decoding="async">
+            <span class="events__split" aria-hidden="true"></span>
+            <div class="events__info">
+              <h3 class="events__name">Marriage Ceremony</h3>
+              <svg class="events__mini" viewBox="0 0 120 12" aria-hidden="true">
+                <path d="M8 6h38M74 6h38" fill="none" stroke="currentColor" stroke-width="1"/>
+                <path d="M48 6c3-4 6-4 9 0-3 2.4-6 2.4-9 0zM63 6c3-4 6-4 9 0-3 2.4-6 2.4-9 0z" fill="none" stroke="currentColor" stroke-width="1"/>
+                <path d="M60 2.2 62.2 6 60 9.8 57.8 6Z" fill="currentColor"/>
+              </svg>
+              <p class="events__when">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 9.5h17M8 3.5v3.2M16 3.5v3.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M7.2 13h2.2v2.2H7.2zm4.2 0h2.2v2.2h-2.2zm4.2 0h2.2v2.2h-2.2zM7.2 16.6h2.2v2.2H7.2zm4.2 0h2.2v2.2h-2.2z" fill="currentColor"/></svg>
+                <span>28 February 2027</span>
+              </p>
+              <p class="events__where">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.2-5.4 6.2-10.1A6.2 6.2 0 0 0 12 4.7a6.2 6.2 0 0 0-6.2 6.2C5.8 15.6 12 21 12 21z" fill="currentColor"/><circle cx="12" cy="10.7" r="2.15" fill="#fff6ea"/></svg>
+                <span>SB Hall, Kodungallur</span>
+              </p>
+              <a class="events__map" href="https://www.google.com/maps/search/?api=1&amp;query=SB+Convention+Centre+RBM+Arcade+Kodungallur" target="_blank" rel="noopener noreferrer">Location</a>
+            </div>
+          </article>
+
+          <div class="events__rule events__rule--between" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 120 22">
+              <path d="M8 11c8-7 16-6 22 0" fill="none" stroke="currentColor" stroke-width="1.05" stroke-linecap="round"/>
+              <path d="M32 11c3-5 8-6 11-2 1.4 1.6.6 3.6-1.4 3.6" fill="none" stroke="currentColor" stroke-width="1.05" stroke-linecap="round"/>
+              <path d="M60 18.4c-5.2-3.8-7.8-6.4-7.8-9.4 0-2.1 1.6-3.6 3.7-3.6 1.3 0 2.5.7 4.1 2.2 1.6-1.5 2.8-2.2 4.1-2.2 2.1 0 3.7 1.5 3.7 3.6 0 3-2.6 5.6-7.8 9.4z" fill="none" stroke="currentColor" stroke-width="1.15"/>
+              <path d="M88 11c-3-5-8-6-11-2-1.4 1.6-.6 3.6 1.4 3.6" fill="none" stroke="currentColor" stroke-width="1.05" stroke-linecap="round"/>
+              <path d="M112 11c-8-7-16-6-22 0" fill="none" stroke="currentColor" stroke-width="1.05" stroke-linecap="round"/>
+            </svg>
+            <span></span>
+          </div>
+
+          <article class="events__card events__card--hall">
+            <svg class="events__rim" viewBox="0 0 540 210" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M28 8h484c10 0 16 8 16 16v8c-8 2-12 8-12 16v114c0 8 4 14 12 16v8c0 8-6 16-16 16H28c-10 0-16-8-16-16v-8c8-2 12-8 12-16V48c0-8-4-14-12-16v-8C12 16 18 8 28 8z" fill="#fff6ea" stroke="#c4923c" stroke-width="3"/>
+              <path d="M34 16h472c6 0 10 5 10 10v6c-6 2-9 7-9 13v120c0 6 3 11 9 13v6c0 5-4 10-10 10H34c-6 0-10-5-10-10v-6c6-2 9-7 9-13V45c0-6-3-11-9-13v-6c0-5 4-10 10-10z" fill="none" stroke="#e4c07a" stroke-width="1.4"/>
+            </svg>
+            <img class="events__art" src="assets/events-hall.jpg" alt="" width="189" height="207" decoding="async">
+            <span class="events__split" aria-hidden="true"></span>
+            <div class="events__info">
+              <h3 class="events__name events__name--short">Reception</h3>
+              <svg class="events__mini" viewBox="0 0 120 12" aria-hidden="true">
+                <path d="M8 6h38M74 6h38" fill="none" stroke="currentColor" stroke-width="1"/>
+                <path d="M48 6c3-4 6-4 9 0-3 2.4-6 2.4-9 0zM63 6c3-4 6-4 9 0-3 2.4-6 2.4-9 0z" fill="none" stroke="currentColor" stroke-width="1"/>
+                <path d="M60 2.2 62.2 6 60 9.8 57.8 6Z" fill="currentColor"/>
+              </svg>
+              <p class="events__when">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 9.5h17M8 3.5v3.2M16 3.5v3.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M7.2 13h2.2v2.2H7.2zm4.2 0h2.2v2.2h-2.2zm4.2 0h2.2v2.2h-2.2zM7.2 16.6h2.2v2.2H7.2zm4.2 0h2.2v2.2h-2.2z" fill="currentColor"/></svg>
+                <span>6:00 PM, 28 February 2027</span>
+              </p>
+              <p class="events__where">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.2-5.4 6.2-10.1A6.2 6.2 0 0 0 12 4.7a6.2 6.2 0 0 0-6.2 6.2C5.8 15.6 12 21 12 21z" fill="currentColor"/><circle cx="12" cy="10.7" r="2.15" fill="#fff6ea"/></svg>
+                <span>Durbar Hall, Kodungallur</span>
+              </p>
+              <a class="events__map" href="https://www.google.com/maps/search/?api=1&amp;query=Kbees+Durbar+Convention+Centre+Kodungallur" target="_blank" rel="noopener noreferrer">Location</a>
+            </div>
+          </article>
+        </div>
         <span class="events__sheen" aria-hidden="true"></span>
-        <a class="events__place events__place--ceremony" href="https://www.google.com/maps/search/?api=1&amp;query=SB+Convention+Centre+RBM+Arcade+Kodungallur" target="_blank" rel="noopener noreferrer" aria-label="SB Hall location">SB Hall location</a>
-        <a class="events__place events__place--reception" href="https://www.google.com/maps/search/?api=1&amp;query=Kbees+Durbar+Convention+Centre+Kodungallur" target="_blank" rel="noopener noreferrer" aria-label="Durbar Hall location">Durbar Hall location</a>
       </div>
     </section>
 
@@ -321,36 +397,81 @@
       </div>
     </section>
 
-    <!-- RSVP, from the reference card: names, contact, attendance and guests. -->
+    <!-- RSVP on the velvet background. The wording and fields are text, not part of the picture. -->
     <section id="rsvp" class="rsvp" aria-label="RSVP. Kindly respond by 28 February 2027. Thank you. Your presence is our greatest blessing.">
       <div class="rsvp__frame">
-        <img class="rsvp__picture" src="assets/rsvp-scene.jpg" alt="" width="576" height="1024" decoding="async">
+        <img class="rsvp__picture" src="assets/rsvp-bg.jpg" alt="" width="576" height="1024" decoding="async">
         <span class="rsvp__sheen" aria-hidden="true"></span>
-        <form class="rsvp__form" id="rsvp-form" novalidate>
-          <label class="rsvp__sr" for="rsvp-name">Name(s)</label>
-          <input class="rsvp__field rsvp__field--name" id="rsvp-name" name="name" type="text" autocomplete="name" required>
+        <div class="rsvp__panel">
+          <div class="rsvp__ornament" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 36 14"><path d="M2 8c6-7 10-7 16 0 6-7 10-7 16 0" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M18 2.2c1.4 1.6 1.4 3.4 0 5.2-1.4-1.8-1.4-3.6 0-5.2z" fill="currentColor"/></svg>
+            <span></span>
+          </div>
+          <h2 class="rsvp__title">RSVP</h2>
+          <div class="rsvp__ornament rsvp__ornament--heart" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 22"><path d="M14 19.2C8.2 15.2 5 12.2 5 8.6 5 6 7 4.2 9.6 4.2c1.6 0 3 .8 4.4 2.4 1.4-1.6 2.8-2.4 4.4-2.4C21 4.2 23 6 23 8.6c0 3.6-3.2 6.6-9 10.6z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+            <span></span>
+          </div>
+          <p class="rsvp__lead">Kindly respond by 28 February 2027</p>
+          <div class="rsvp__ornament rsvp__ornament--knot" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 12"><path d="M2 6h7M19 6h7" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M14 1.4 16.4 6 14 10.6 11.6 6Z" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="14" cy="6" r="1.1" fill="currentColor"/></svg>
+            <span></span>
+          </div>
 
-          <label class="rsvp__sr" for="rsvp-phone">Contact Number</label>
-          <input class="rsvp__field rsvp__field--phone" id="rsvp-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+          <form class="rsvp__form" id="rsvp-form" novalidate>
+            <div class="rsvp__line">
+              <svg class="rsvp__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.3" fill="currentColor"/><path d="M5.4 19.2c.6-3.6 3.1-5.5 6.6-5.5s6 1.9 6.6 5.5" fill="currentColor"/></svg>
+              <label class="rsvp__label" for="rsvp-name">Name(s):</label>
+              <input class="rsvp__field" id="rsvp-name" name="name" type="text" autocomplete="name" required>
+            </div>
 
-          <fieldset class="rsvp__attend">
-            <legend class="rsvp__sr">Will you attend?</legend>
-            <label class="rsvp__choice rsvp__choice--yes">
-              <input type="radio" name="attend" value="Yes" required>
-              <span class="rsvp__sr">Yes</span>
-            </label>
-            <label class="rsvp__choice rsvp__choice--no">
-              <input type="radio" name="attend" value="No">
-              <span class="rsvp__sr">No</span>
-            </label>
-          </fieldset>
+            <div class="rsvp__line">
+              <svg class="rsvp__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 3.8h3.1l1.2 3.2-1.8 1.2a12.4 12.4 0 0 0 5.1 5.1l1.2-1.8 3.2 1.2v3.1c0 .8-.6 1.5-1.4 1.6-6.2.7-12.3-5.4-11.6-11.6.1-.8.8-1.4 1.6-1.4z" fill="currentColor"/></svg>
+              <label class="rsvp__label" for="rsvp-phone">Contact Number:</label>
+              <input class="rsvp__field" id="rsvp-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
 
-          <label class="rsvp__sr" for="rsvp-guests">No. of Guests</label>
-          <input class="rsvp__field rsvp__field--guests" id="rsvp-guests" name="guests" type="number" min="0" max="20" inputmode="numeric">
+            <div class="rsvp__line rsvp__line--attend" role="radiogroup" aria-label="Will you attend?">
+              <svg class="rsvp__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.2" cy="8.2" r="2.6" fill="currentColor"/><circle cx="15.8" cy="8.2" r="2.6" fill="currentColor"/><path d="M3.2 18.6c.5-3 2.4-4.6 5-4.6s4.5 1.6 5 4.6M10.8 18.6c.5-3 2.4-4.6 5-4.6s4.5 1.6 5 4.6" fill="currentColor"/></svg>
+              <span class="rsvp__label">Will you attend?</span>
+              <div class="rsvp__choices">
+                <label class="rsvp__choice">
+                  <input type="radio" name="attend" value="Yes" required>
+                  <span>Yes</span>
+                </label>
+                <label class="rsvp__choice">
+                  <input type="radio" name="attend" value="No">
+                  <span>No</span>
+                </label>
+              </div>
+            </div>
 
-          <button class="rsvp__send" type="submit">Send</button>
-          <p class="rsvp__note" id="rsvp-note" role="status"></p>
-        </form>
+            <div class="rsvp__line rsvp__line--guests">
+              <svg class="rsvp__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.2" cy="8.2" r="2.6" fill="currentColor"/><circle cx="15.8" cy="8.2" r="2.6" fill="currentColor"/><path d="M3.2 18.6c.5-3 2.4-4.6 5-4.6s4.5 1.6 5 4.6M10.8 18.6c.5-3 2.4-4.6 5-4.6s4.5 1.6 5 4.6" fill="currentColor"/></svg>
+              <label class="rsvp__label" for="rsvp-guests">No. of Guests:</label>
+              <input class="rsvp__field rsvp__field--guests" id="rsvp-guests" name="guests" type="number" min="0" max="20" inputmode="numeric">
+              <button class="rsvp__send" type="submit">Send</button>
+            </div>
+            <p class="rsvp__note" id="rsvp-note" role="status"></p>
+
+          <div class="rsvp__ornament rsvp__ornament--heart rsvp__ornament--thanks" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 22"><path d="M14 19.2C8.2 15.2 5 12.2 5 8.6 5 6 7 4.2 9.6 4.2c1.6 0 3 .8 4.4 2.4 1.4-1.6 2.8-2.4 4.4-2.4C21 4.2 23 6 23 8.6c0 3.6-3.2 6.6-9 10.6z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+            <span></span>
+          </div>
+          <p class="rsvp__thanks">Thank You</p>
+          <svg class="rsvp__flourish" viewBox="0 0 180 16" aria-hidden="true"><path d="M8 6c28 10 52-8 82 0s46 8 82-2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <p class="rsvp__blessing">Your presence is our greatest blessing.</p>
+          <div class="rsvp__ornament rsvp__ornament--heart" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 22"><path d="M14 19.2C8.2 15.2 5 12.2 5 8.6 5 6 7 4.2 9.6 4.2c1.6 0 3 .8 4.4 2.4 1.4-1.6 2.8-2.4 4.4-2.4C21 4.2 23 6 23 8.6c0 3.6-3.2 6.6-9 10.6z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+            <span></span>
+          </div>
+          </form>
+        </div>
       </div>
     </section>
   </main>
