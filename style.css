@@ -484,13 +484,11 @@ button {
 
 /* ---------- Family blessings ---------- */
 
-/* The picture fills the phone. Tall screens keep the velvet around it. */
+/* The picture fills the section, so the next section follows it directly. */
 .family {
   display: grid;
   align-items: start;
   justify-items: center;
-  min-height: 100vh;
-  min-height: 100lvh;
   background: #4a120e;
 }
 
@@ -546,8 +544,6 @@ button {
   display: grid;
   align-items: start;
   justify-items: center;
-  min-height: 100vh;
-  min-height: 100lvh;
   background: #f6ead4;
 }
 

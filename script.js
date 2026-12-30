@@ -20,6 +20,7 @@
   const $ = (id) => document.getElementById(id);
   const film = $('film');
   const hold = $('hold');
+  const music = $('music');
   const sound = $('sound');
   const preloader = $('preloader');
   const canvas = $('glitter');
@@ -904,9 +905,10 @@
   /* ---------- Film ---------- */
 
   function startFilm() {
-    film.muted = false;
-    // Playing inside the tap is what unlocks sound on phones, so start at once,
-    // then hold on the first frame until the powder has begun to lift.
+    film.muted = true;
+    // The tap unlocks sound on phones, so the song starts here with the picture.
+    startMusic();
+    // Start the picture at once, then hold on the first frame until the powder has begun to lift.
     film.play().then(() => {
       if (calm) return;
       film.pause();
@@ -916,16 +918,20 @@
   }
 
   function playFilm() {
-    film.play().catch(() => {
-      // Sound refused: play silently and let the button say so.
-      setMuted(true);
-      film.play().catch(() => document.body.classList.add('show-names'));
-    });
+    film.muted = true;
+    film.play().catch(() => document.body.classList.add('show-names'));
+  }
+
+  function startMusic() {
+    music.muted = false;
+    music.play().then(() => setMuted(false), () => setMuted(true));
   }
 
   function setMuted(muted) {
-    film.muted = muted;
+    music.muted = muted;
     sound.setAttribute('aria-pressed', String(muted));
+    sound.setAttribute('aria-label', muted ? 'Play music' : 'Mute music');
+    if (!muted && music.paused) music.play().catch(() => setMuted(true));
   }
 
   // Dissolve from a still of the last frame into the dance.
@@ -935,6 +941,7 @@
     hold.getContext('2d').drawImage(film, 0, 0);
     hold.style.opacity = 1;
     film.addEventListener('seeked', () => {
+      film.muted = true;
       film.play().catch(() => {});
       hold.animate([{ opacity: 1 }, { opacity: 0 }], { duration: LOOP_FADE, easing: 'ease-in-out' });
       hold.style.opacity = 0;
@@ -947,7 +954,7 @@
     if (!film.seeking && film.duration - film.currentTime < 0.3) loopDance();
   });
   film.addEventListener('ended', () => { if (!film.seeking) loopDance(); });
-  sound.addEventListener('click', () => setMuted(!film.muted));
+  sound.addEventListener('click', () => setMuted(!music.muted));
 
   /* ---------- Falling glitter ---------- */
 
@@ -1109,6 +1116,7 @@
 
   async function init() {
     if (film.readyState === 0) film.load();
+    music.load();
 
     const picture = new Image();
     picture.src = window.PRELOADER_ART;
